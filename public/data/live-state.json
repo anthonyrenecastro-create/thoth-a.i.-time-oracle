@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T11:22:45.104412+00:00",
+  "generatedAt": "2026-12-06T11:22:32.467671+00:00",
   "sources": [
     {
       "id": "openrouter",
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "ok",
-      "fetchedAt": "2026-12-05T11:22:45.104412+00:00",
-      "detail": "472 models listed with live prices and context windows",
+      "fetchedAt": "2026-12-06T11:22:32.467671+00:00",
+      "detail": "464 models listed with live prices and context windows",
       "feeds": "Frontier + open model twins: names, context capacity, inference cost"
     },
     {
@@ -16,7 +16,7 @@
       "name": "Hugging Face Hub",
       "url": "https://huggingface.co/api/models",
       "status": "ok",
-      "fetchedAt": "2026-12-05T11:22:45.104412+00:00",
+      "fetchedAt": "2026-12-06T11:22:32.467671+00:00",
       "detail": "4 flagship open-weight models with real parameter counts and downloads",
       "feeds": "Open model twins: parameter scale, download momentum"
     }
@@ -89,10 +89,10 @@
       "label": "DeepSeek-V3.2",
       "provider": "deepseek-ai",
       "paramsB": 685.355329792,
-      "downloads": 13959212,
-      "likes": 1521,
+      "downloads": 14104684,
+      "likes": 1522,
       "contextTokens": 163840,
-      "blendedUsdPer1k": 0.0005295,
+      "blendedUsdPer1k": 0.00035000000000000005,
       "openrouterId": "deepseek/deepseek-v3.2"
     },
     {
@@ -100,7 +100,7 @@
       "label": "Qwen3-235B-A22B-Instruct-2507",
       "provider": "Qwen",
       "paramsB": 235.09363456,
-      "downloads": 25554,
+      "downloads": 25089,
       "likes": 810,
       "contextTokens": 262144,
       "blendedUsdPer1k": 0.00047,
@@ -111,7 +111,7 @@
       "label": "Kimi-K2-Instruct",
       "provider": "moonshotai",
       "paramsB": 1026.408235864,
-      "downloads": 193496,
+      "downloads": 186113,
       "likes": 2370,
       "contextTokens": 262144,
       "blendedUsdPer1k": 0.002065,
@@ -122,7 +122,7 @@
       "label": "Llama-4-Maverick-17B-128E-Instruct",
       "provider": "meta-llama",
       "paramsB": 401.583781376,
-      "downloads": 20605,
+      "downloads": 20845,
       "likes": 531,
       "contextTokens": 524288,
       "blendedUsdPer1k": 0.000675,
@@ -130,9 +130,9 @@
     }
   ],
   "aggregates": {
-    "catalogModels": 472,
+    "catalogModels": 464,
     "maxContextTokens": 2000000,
-    "medianCatalogBlendedUsdPer1k": 0.0014000000000000002,
+    "medianCatalogBlendedUsdPer1k": 0.0014,
     "frontierCount": 6
   },
   "provenance": {
