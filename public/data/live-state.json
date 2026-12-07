@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T11:22:32.467671+00:00",
+  "generatedAt": "2026-12-07T11:23:29.585517+00:00",
   "sources": [
     {
       "id": "openrouter",
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "ok",
-      "fetchedAt": "2026-12-06T11:22:32.467671+00:00",
+      "fetchedAt": "2026-12-07T11:23:29.585517+00:00",
       "detail": "464 models listed with live prices and context windows",
       "feeds": "Frontier + open model twins: names, context capacity, inference cost"
     },
@@ -16,7 +16,7 @@
       "name": "Hugging Face Hub",
       "url": "https://huggingface.co/api/models",
       "status": "ok",
-      "fetchedAt": "2026-12-06T11:22:32.467671+00:00",
+      "fetchedAt": "2026-12-07T11:23:29.585517+00:00",
       "detail": "4 flagship open-weight models with real parameter counts and downloads",
       "feeds": "Open model twins: parameter scale, download momentum"
     }
@@ -90,7 +90,7 @@
       "provider": "deepseek-ai",
       "paramsB": 685.355329792,
       "downloads": 14104684,
-      "likes": 1522,
+      "likes": 1523,
       "contextTokens": 163840,
       "blendedUsdPer1k": 0.00035000000000000005,
       "openrouterId": "deepseek/deepseek-v3.2"
@@ -123,7 +123,7 @@
       "provider": "meta-llama",
       "paramsB": 401.583781376,
       "downloads": 20845,
-      "likes": 531,
+      "likes": 532,
       "contextTokens": 524288,
       "blendedUsdPer1k": 0.000675,
       "openrouterId": "meta-llama/llama-4-maverick"
