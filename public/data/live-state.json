@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T11:27:10.227374+00:00",
+  "generatedAt": "2026-12-11T11:26:11.473510+00:00",
   "sources": [
     {
       "id": "openrouter",
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "ok",
-      "fetchedAt": "2026-12-10T11:27:10.227374+00:00",
-      "detail": "474 models listed with live prices and context windows",
+      "fetchedAt": "2026-12-11T11:26:11.473510+00:00",
+      "detail": "473 models listed with live prices and context windows",
       "feeds": "Frontier + open model twins: names, context capacity, inference cost"
     },
     {
@@ -16,7 +16,7 @@
       "name": "Hugging Face Hub",
       "url": "https://huggingface.co/api/models",
       "status": "ok",
-      "fetchedAt": "2026-12-10T11:27:10.227374+00:00",
+      "fetchedAt": "2026-12-11T11:26:11.473510+00:00",
       "detail": "4 flagship open-weight models with real parameter counts and downloads",
       "feeds": "Open model twins: parameter scale, download momentum"
     }
@@ -89,8 +89,8 @@
       "label": "DeepSeek-V3.2",
       "provider": "deepseek-ai",
       "paramsB": 685.355329792,
-      "downloads": 14500063,
-      "likes": 1527,
+      "downloads": 14776023,
+      "likes": 1529,
       "contextTokens": 163840,
       "blendedUsdPer1k": 0.00035000000000000005,
       "openrouterId": "deepseek/deepseek-v3.2"
@@ -100,7 +100,7 @@
       "label": "Qwen3-235B-A22B-Instruct-2507",
       "provider": "Qwen",
       "paramsB": 235.09363456,
-      "downloads": 26521,
+      "downloads": 25836,
       "likes": 810,
       "contextTokens": 262144,
       "blendedUsdPer1k": 0.00032,
@@ -111,7 +111,7 @@
       "label": "Kimi-K2-Instruct",
       "provider": "moonshotai",
       "paramsB": 1026.408235864,
-      "downloads": 192791,
+      "downloads": 190335,
       "likes": 2370,
       "contextTokens": 262144,
       "blendedUsdPer1k": 0.002065,
@@ -122,7 +122,7 @@
       "label": "Llama-4-Maverick-17B-128E-Instruct",
       "provider": "meta-llama",
       "paramsB": 401.583781376,
-      "downloads": 21150,
+      "downloads": 21314,
       "likes": 534,
       "contextTokens": 524288,
       "blendedUsdPer1k": 0.000675,
@@ -130,9 +130,9 @@
     }
   ],
   "aggregates": {
-    "catalogModels": 474,
+    "catalogModels": 473,
     "maxContextTokens": 2000000,
-    "medianCatalogBlendedUsdPer1k": 0.001325,
+    "medianCatalogBlendedUsdPer1k": 0.0012625,
     "frontierCount": 6
   },
   "provenance": {
