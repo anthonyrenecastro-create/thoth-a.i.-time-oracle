@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:17:31.484159+00:00",
+  "generatedAt": "2026-12-22T17:59:43.136138+00:00",
   "sources": [
     {
       "id": "openrouter",
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "ok",
-      "fetchedAt": "2026-12-21T20:17:31.484159+00:00",
+      "fetchedAt": "2026-12-22T17:59:43.136138+00:00",
       "detail": "487 models listed with live prices and context windows",
       "feeds": "Frontier + open model twins: names, context capacity, inference cost"
     },
@@ -16,21 +16,21 @@
       "name": "Hugging Face Hub",
       "url": "https://huggingface.co/api/models",
       "status": "ok",
-      "fetchedAt": "2026-12-21T20:17:31.484159+00:00",
+      "fetchedAt": "2026-12-22T17:59:43.136138+00:00",
       "detail": "4 flagship open-weight models with real parameter counts and downloads",
       "feeds": "Open model twins: parameter scale, download momentum"
     }
   ],
   "frontierModels": [
     {
-      "id": "openai/gpt-5.5-pro",
-      "label": "OpenAI: GPT-5.5 Pro",
+      "id": "openai/gpt-6.2-cyber",
+      "label": "OpenAI: GPT-6.2 Cyber",
       "provider": "openai",
       "contextTokens": 1050000,
-      "blendedUsdPer1k": 0.10500000000000001,
-      "promptUsdPer1k": 0.030000000000000002,
-      "completionUsdPer1k": 0.18000000000000002,
-      "created": 1777051896
+      "blendedUsdPer1k": 0.12000000000000001,
+      "promptUsdPer1k": 0.04,
+      "completionUsdPer1k": 0.2,
+      "created": 1797888342
     },
     {
       "id": "anthropic/claude-opus-4.1",
@@ -89,7 +89,7 @@
       "label": "DeepSeek-V3.2",
       "provider": "deepseek-ai",
       "paramsB": 685.355329792,
-      "downloads": 14042441,
+      "downloads": 14078806,
       "likes": 1544,
       "contextTokens": 163840,
       "blendedUsdPer1k": 0.00032,
@@ -100,7 +100,7 @@
       "label": "Qwen3-235B-A22B-Instruct-2507",
       "provider": "Qwen",
       "paramsB": 235.09363456,
-      "downloads": 18432,
+      "downloads": 18543,
       "likes": 810,
       "contextTokens": 262144,
       "blendedUsdPer1k": 0.00047,
@@ -111,7 +111,7 @@
       "label": "Kimi-K2-Instruct",
       "provider": "moonshotai",
       "paramsB": 1026.408235864,
-      "downloads": 154197,
+      "downloads": 154715,
       "likes": 2372,
       "contextTokens": 262144,
       "blendedUsdPer1k": 0.002065,
@@ -122,7 +122,7 @@
       "label": "Llama-4-Maverick-17B-128E-Instruct",
       "provider": "meta-llama",
       "paramsB": 401.583781376,
-      "downloads": 19521,
+      "downloads": 18963,
       "likes": 538,
       "contextTokens": 524288,
       "blendedUsdPer1k": 0.000675,
@@ -132,7 +132,7 @@
   "aggregates": {
     "catalogModels": 487,
     "maxContextTokens": 4194304,
-    "medianCatalogBlendedUsdPer1k": 0.0013162500000000001,
+    "medianCatalogBlendedUsdPer1k": 0.00132,
     "frontierCount": 6
   },
   "provenance": {
