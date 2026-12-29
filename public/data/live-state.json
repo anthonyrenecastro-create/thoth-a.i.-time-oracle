@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T21:33:11.656238+00:00",
+  "generatedAt": "2026-12-29T18:54:51.734677+00:00",
   "sources": [
     {
       "id": "openrouter",
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "ok",
-      "fetchedAt": "2026-12-28T21:33:11.656238+00:00",
+      "fetchedAt": "2026-12-29T18:54:51.734677+00:00",
       "detail": "491 models listed with live prices and context windows",
       "feeds": "Frontier + open model twins: names, context capacity, inference cost"
     },
@@ -16,7 +16,7 @@
       "name": "Hugging Face Hub",
       "url": "https://huggingface.co/api/models",
       "status": "ok",
-      "fetchedAt": "2026-12-28T21:33:11.656238+00:00",
+      "fetchedAt": "2026-12-29T18:54:51.734677+00:00",
       "detail": "4 flagship open-weight models with real parameter counts and downloads",
       "feeds": "Open model twins: parameter scale, download momentum"
     }
@@ -89,8 +89,8 @@
       "label": "DeepSeek-V3.2",
       "provider": "deepseek-ai",
       "paramsB": 685.355329792,
-      "downloads": 13126426,
-      "likes": 1547,
+      "downloads": 12949899,
+      "likes": 1568,
       "contextTokens": 163840,
       "blendedUsdPer1k": 0.00032,
       "openrouterId": "deepseek/deepseek-v3.2"
@@ -100,10 +100,10 @@
       "label": "Qwen3-235B-A22B-Instruct-2507",
       "provider": "Qwen",
       "paramsB": 235.09363456,
-      "downloads": 16276,
+      "downloads": 16138,
       "likes": 807,
       "contextTokens": 262144,
-      "blendedUsdPer1k": 0.00047,
+      "blendedUsdPer1k": 0.00032,
       "openrouterId": "qwen/qwen3-235b-a22b-2507"
     },
     {
@@ -111,8 +111,8 @@
       "label": "Kimi-K2-Instruct",
       "provider": "moonshotai",
       "paramsB": 1026.408235864,
-      "downloads": 144944,
-      "likes": 2372,
+      "downloads": 143094,
+      "likes": 2373,
       "contextTokens": 262144,
       "blendedUsdPer1k": 0.002065,
       "openrouterId": "moonshotai/kimi-k2.7-code"
@@ -122,7 +122,7 @@
       "label": "Llama-4-Maverick-17B-128E-Instruct",
       "provider": "meta-llama",
       "paramsB": 401.583781376,
-      "downloads": 15207,
+      "downloads": 14655,
       "likes": 540,
       "contextTokens": 524288,
       "blendedUsdPer1k": 0.000675,
